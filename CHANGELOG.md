@@ -8,6 +8,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.18.2] - 2026-11-08
+
+### Changed
+
+- Jomox Alpha Base
+
 ## [1.18.1] - 2026-11-07
 
 ### Changed
@@ -235,7 +241,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   import and export them as JSON, and delete saved devices.
 - A dark interface sized for desktop browsers.
 
-[Unreleased]: https://github.com/llozd/midi-randomiser/compare/v1.18.1...HEAD
+[Unreleased]: https://github.com/llozd/midi-randomiser/compare/v1.18.2...HEAD
+[1.18.2]: https://github.com/llozd/midi-randomiser/compare/v1.18.1...v1.18.2
 [1.18.1]: https://github.com/llozd/midi-randomiser/compare/v1.18.0...v1.18.1
 [1.18.0]: https://github.com/llozd/midi-randomiser/compare/v1.17.1...v1.18.0
 [1.17.1]: https://github.com/llozd/midi-randomiser/compare/v1.17.0...v1.17.1
