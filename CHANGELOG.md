@@ -8,6 +8,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.20.0] - 2026-12-19
+
+### Added
+
+- Sequential Six-Trak
+
 ## [1.19.0] - 2026-12-16
 
 ### Added
@@ -253,7 +259,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   import and export them as JSON, and delete saved devices.
 - A dark interface sized for desktop browsers.
 
-[Unreleased]: https://github.com/llozd/midi-randomiser/compare/v1.19.0...HEAD
+[Unreleased]: https://github.com/llozd/midi-randomiser/compare/v1.20.0...HEAD
+[1.20.0]: https://github.com/llozd/midi-randomiser/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/llozd/midi-randomiser/compare/v1.18.2...v1.19.0
 [1.18.2]: https://github.com/llozd/midi-randomiser/compare/v1.18.1...v1.18.2
 [1.18.1]: https://github.com/llozd/midi-randomiser/compare/v1.18.0...v1.18.1
